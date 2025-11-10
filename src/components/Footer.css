@@ -1,0 +1,33 @@
+.footer {
+  background: linear-gradient(180deg, #0b132b 0%, #1c2541 100%);
+  color: #fff !important;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer p,
+.footer li,
+.footer a,
+.footer span {
+  color: #ffffff !important;
+}
+
+.text-muted {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #6dd5fa, #2980b9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #ffffff;
+}
+
+.footer-link {
+  color: #dcdcdc !important;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #6dd5fa !important;
+}

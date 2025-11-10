@@ -1,0 +1,44 @@
+.service-detail {
+  background: radial-gradient(circle at top, #0a0a1a, #10102a);
+  color: white;
+  min-height: 100vh;
+  padding-top: 150px;
+  text-align: center;
+}
+
+.detail-title {
+  font-size: 2.4rem;
+  color: #00c6ff;
+  margin-bottom: 30px;
+}
+
+.detail-desc {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #ddd;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.detail-extra {
+  color: #a0c4ff;
+  font-size: 1rem;
+  margin-top: 20px;
+  line-height: 1.7;
+}
+
+.btn-glow {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-glow:hover {
+  background: linear-gradient(90deg, #00c6ff, #007bff);
+  box-shadow: 0 0 20px rgba(0, 170, 255, 0.6);
+  transform: scale(1.05);
+}

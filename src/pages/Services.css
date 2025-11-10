@@ -1,0 +1,72 @@
+
+.services-section {
+  background: linear-gradient(180deg, #050510, #0b0b1f);
+  color: white;
+  min-height: 100vh;
+  padding: 100px 0;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #00c6ff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 50px;
+}
+
+
+.service-card {
+  background: linear-gradient(145deg, #0e0e22, #1b1b3a);
+  color: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  transition: all 0.4s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 170, 255, 0.1);
+}
+
+
+.service-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(0, 200, 255, 0.4);
+  border: 1px solid rgba(0, 200, 255, 0.2);
+}
+
+
+.card-desc {
+  font-size: 1rem;
+  color: #bdbdbd;
+}
+
+.card-extra {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  line-height: 1.5;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.service-card:hover .card-extra {
+  opacity: 1;
+}
+
+
+.btn-glow {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-glow:hover {
+  background: linear-gradient(90deg, #00c6ff, #007bff);
+  box-shadow: 0 0 20px rgba(0, 170, 255, 0.6);
+  transform: scale(1.05);
+}
